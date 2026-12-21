@@ -494,6 +494,7 @@ body{background:radial-gradient(ellipse at 50% 45%,#f7ecda,#d6c09e 64%,#b19773)}
 .day.wedding-date{color:#8a5229}
 .event-panel{background:linear-gradient(158deg,#fff9ee,#efdfc4);border-color:#b49368}
 .event-card{--accent:#765021;--seal:#aa793a;--petal:#e8c576;--petal-shade:#a36c3b;--petal-light:#fff0cc}
+.event-gotido{--accent:#6b4725;--seal:#a58048;--petal:#dfbf8a;--petal-shade:#9b754b;--petal-light:#fff0d2}
 .event-sangeet{--accent:#634627;--seal:#8c6940;--petal:#c9a574;--petal-shade:#87603b;--petal-light:#f9e7c6}
 .event-pheras{--accent:#704017;--seal:#a06c39;--petal:#d5a363;--petal-shade:#986136;--petal-light:#ffe6bf}
 .scratch-stationery{background:radial-gradient(ellipse at center,#fffaf0,#ead8b9)}
@@ -611,6 +612,7 @@ window.WEDDING = {
   surpriseMessage: "We're saying ‘I do.’ Don't you dare say ‘I'll try.’",
   events: [
     {name:'Haldi', date:'2027-02-10', time:'10:30 AM', key:'haldi'},
+    {name:'Gotido', date:'2027-02-10', time:'5:00 PM', key:'gotido'},
     {name:'Sangeet', date:'2027-02-10', time:'9:00 PM', key:'sangeet'},
     {name:'Pheras', date:'2027-02-11', time:'', key:'pheras'}
   ],
@@ -789,7 +791,7 @@ window.WEDDING = {
   function textEl(tag,cls,content){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=content;return e;}
   // Original unfolding ceremony cards. Their heights are reserved so fast scrolling never jumps.
   const eventCards=[];
-  const eventSymbols={haldi:'✿',sangeet:'♫',pheras:'✧'};
+  const eventSymbols={haldi:'✿',gotido:'✦',sangeet:'♫',pheras:'✧'};
   function eventDate(e){return fmt(parseDate(e.date),{weekday:'long',day:'numeric',month:'long'});}
   function downloadCalendar(name,eventDateValue,time='',fileName='wedding.ics'){
     const startDate=parseDate(eventDateValue),next=new Date(startDate);next.setDate(next.getDate()+1);
